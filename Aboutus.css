@@ -1,0 +1,151 @@
+body {
+    background-color: #ed9e3c;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+   background-image: url(a.jpg);
+    background-position: bottom  right;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: rgb(240, 200, 147);
+   background-size: 500px; 
+    .thin {
+        border-width: thin; 
+    }
+    padding: 100px;
+    text-align: center;
+    color: #bc1c1c;
+
+  }
+
+   .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  header {
+    background-color: #f17f7f;
+    padding: 20px;
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  a {
+    color: blue;
+  }
+  /*
+  .navbar {
+    margin-top: 10px;
+  }
+  
+  .nav-link {
+    color: #d0cdc6;
+    text-decoration: none;
+    margin-right: 10px;
+  }
+  /* Hero Section Styles 
+  .hero {
+    background-image: url(imamu.png);
+    background-size: cover;
+    background-position: bottom right;
+    padding: 100px;
+    text-align: center;
+    color: #a81313;
+  }
+  
+  .hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+   */
+  
+  /* Menu Section Styles */
+  .menu {
+    margin-top: 40px;
+    text-align: center;
+  }
+  
+  .menu-item {
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+  
+  .menu-item img {
+    max-width: 100%;
+  }
+  
+  .menu-item h3 {
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .menu-item p {
+    margin-top: 5px;
+    font-size: 16px;
+  }
+  
+  /* Contact Section Styles */
+  .contact {
+    margin-top: 40px;
+    text-align: center;
+  }
+  
+  .contact-info {
+    margin-bottom: 20px;
+  }
+  
+  .contact-info i {
+    margin-right: 10px;
+  }
+  
+  .contact-form {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .contact-form button {
+    background-color: #f03434;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  .contact-form button:hover {
+    background-color: #b43e3e;
+  }
+  footer {
+    background-color: #ed9e3c;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .footer-links {
+    margin-top: .5px;
+  }
+  
+  .footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 10px;
+  }

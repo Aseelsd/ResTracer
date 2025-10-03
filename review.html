@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Item Review Page</title>
+  <link rel="stylesheet" href="Aboutus.css">
+  <style>
+    nav, footer {
+      text-align: center;
+      padding: 10px;
+    }
+    .container, .reviews {
+      width: 80%;
+      margin: 0 auto;
+    }
+    .review {
+      border: 1px solid #ddd;
+      margin-top: 10px;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <button onclick="window.location.href='index.html'">Home</button>
+    <button onclick="window.location.href='Aboutus.html'">About Us</button>
+    <button onclick="window.location.href='Menu.html'">Menu</button>
+    <button onclick="window.location.href='loginAdmin.html'">Admin Login</button>
+  </nav>
+
+  <div class="container">
+    <header>
+      <h1>Chicken Sandwich</h1>
+      <p><strong>Overall Rating:</strong> 4.5/5</p>
+    </header>
+
+    <div class="review">
+      <?php include 'fetch_review.php'; ?>
+    </div>
+
+    <h2>Add Your Review</h2>
+    <form action="review.php" method="POST">
+      <label for="customer-name">Name:</label>
+      <input type="text" id="customer-name" name="customer-name" required>
+      <br><br>
+
+      <label for="rating">Rating:</label>
+      <select id="rating" name="rating" required>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+      </select>
+      <br><br>
+
+      <label for="review">Review:</label>
+      <textarea id="review" name="review" rows="5" required></textarea>
+      <br><br>
+      
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>Contact us at example@example.com</p>
+  </footer>
+</body>
+</html>

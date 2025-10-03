@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Summary</title>
+  <link rel="stylesheet" href="Aboutus.css">
+</head>
+<body>
+  <header>
+    <!-- Header content goes here -->
+  </header>
+
+  <div class="container">
+    <h1>Order Summary</h1>
+    <div class="summary">
+      <h3>Order Number: #123456</h3>
+      <h3>Total Price: <span id="total-price"></span>SR</h3>
+    </div>
+    <button onclick="window.location.href='file:///C:/Users/aseel_mtgpyb6/OneDrive/%D8%B3%D8%B7%D8%AD%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8/IT%20390/project%20codes/review.html?customer-name=aseel&review=so+good+'">
+        Next</button>
+  </div>
+
+  <footer>
+    <p style = "width: 20%"> CONTACT US ON RESTRACER@tracer.com </p> 
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const totalPrice = localStorage.getItem('totalPrice');
+      document.getElementById('total-price').textContent = totalPrice;
+    });
+  </script>
+</body>
+</html>
